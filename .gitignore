@@ -1,0 +1,21 @@
+# Veritabanı
+data/database.sqlite
+data/*.sqlite
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+
+# Log dosyaları
+*.log
+
+# Session dosyaları
+sessions/
+
